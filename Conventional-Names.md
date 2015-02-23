@@ -21,7 +21,7 @@ Use full module names:
 
 **Wrong**: `import Router from "react-router"`, `let less = require("gulp-less");`
 
-**Right**: `import ReactRouter` from "react-router"`, `let gulpLess = require("gulp-less")`;
+**Right**: `import ReactRouter` from "react-router"`, `let gulpLess = require("gulp-less");`
 
 It's tempting to use short names but they (very soon) begin to conflict with common variable names
 and modules of your own application (app-router vs react-route). Trust me, you'll get this.
