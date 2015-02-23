@@ -2,10 +2,10 @@
 
 ## CRUD
 
-* Create: `add` (most of things people create are in real world)
-* Read: `detail` (Read is confusing name)
-* Update: `edit` (Both are good, I still like second better)
-* Delete: `remove` (Delete sounds irreversible, which the action shouldn't be)
+* `add` (create): (most of things people create are in real world)
+* `detail` (read): (read is confusing name)
+* `edit` (update): (both are good, I still like second better)
+* `remove` (delete): (delete sounds irreversible, which the action shouldn't be)
 
 ## Actions
 
