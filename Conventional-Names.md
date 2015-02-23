@@ -7,10 +7,22 @@
 * `edit`: update *(both are good, I still like second better)*
 * `remove`: delete *(delete sounds irreversible, which the action shouldn't be)*
 
-## Actions
+## Reflux Actions
 
 * `entryIndex`: access index page
 * `entryEdit`: access edit form *(page == form in React)*
 * `doEdit`: submit edit form 
 * `doRemove`: submit remove form or click remove link
 * ...
+
+## Imports
+
+Use full module names:
+
+WRONG: `import Router from "react-router"`, `let less = require("gulp-less");`
+RIGHT: `import ReactRouter` from "react-router"`, `let gulpLess = require("gulp-less")`;
+
+It's tempting to use short names but they (very soon) begin to conflict with common variable names
+and modules of your own application (app-router vs react-route). Trust me, you'll get this.
+Just use full names to avoid this pitfall.
+
