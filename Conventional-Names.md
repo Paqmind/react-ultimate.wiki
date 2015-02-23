@@ -10,7 +10,7 @@
 ## Actions
 
 * `entryIndex`: access index page
-* `entryEdit`: access edit form (page == form in React)
+* `entryEdit`: access edit form *(page == form in React)*
 * `doEdit`: submit edit form 
 * `doRemove`: submit remove form or click remove link
 * ...
