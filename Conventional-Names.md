@@ -9,10 +9,11 @@
 
 ## Reflux Actions
 
-* `entryIndex`: access index page
-* `entryEdit`: access edit form *(page == form in React)*
-* `doEdit`: submit edit form 
-* `doRemove`: submit remove form or click remove link
+* `loadMany`: load data for index page
+* `loadOne`: load data for single-model page
+* `add`: submit add form 
+* `edit`: submit edit form 
+* `remove`: submit remove form or click remove link
 * ...
 
 ## Imports
