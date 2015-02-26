@@ -1,5 +1,9 @@
 # Conventions
 
+## Style guide
+
+2 spaces (node), double quotes (clojurescript), ES6
+
 ## Names
 
 ### CRUD
