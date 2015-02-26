@@ -2,7 +2,7 @@
 
 ## Style guide
 
-2 spaces (node), double quotes (clojurescript), ES6
+2 spaces (see node.js), double quotes (see clojurescript), ES6
 
 ## Names
 
