@@ -1,13 +1,15 @@
-# Conventional Names
+# Conventions
 
-## CRUD
+## Names
+
+### CRUD
 
 * `add`: create *(most of things people create are in real world)*
 * `detail`: read *(read is confusing name)*
 * `edit`: update *(both are good, I still like second better)*
 * `remove`: delete *(delete sounds irreversible, which the action shouldn't be)*
 
-## Reflux Actions
+### Reflux Actions
 
 * `loadMany`: load data for index page
 * `loadOne`: load data for single-model page
@@ -16,7 +18,7 @@
 * `remove`: submit remove form or click remove link
 * ...
 
-## Imports
+### Imports
 
 Use extended module names:
 
