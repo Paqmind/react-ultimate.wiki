@@ -48,6 +48,6 @@ $ su <password>
 ## Fixes
 
 ```
-$ bin/fixes/globule  # remove stale lodash (https://github.com/shama/gaze/issues/179)
-$ bin/fixes/gulp     # shebang: node -> babel-node
+$ sudo bin/fixes/globule  # remove stale lodash (https://github.com/shama/gaze/issues/179)
+$ sudo bin/fixes/gulp     # shebang: node -> babel-node
 ```
