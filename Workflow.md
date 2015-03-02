@@ -30,6 +30,7 @@ $ npm install babel -g
 $ npm install bower -g
 $ npm install browserify -g
 $ npm install watchify -g
+$ npm install jshint -g
 
 $ npm outdated
 $ npm outdated -g
