@@ -13,11 +13,14 @@ $ bin/commit [--bin] [<git-commit-params>] -- git stash, gulp dist, git commit, 
 
 ## Deployment
 
+```
 $ bin/stage   -- (TODO should require empty git status) git push, bin/remote/deploy
 $ bin/release -- (TODO should require empty git status) gulp release, git push, bin/remote/deploy
+```
 
 ## NPM
 
+```
 $ npm install               -- installs locally according to package.json
 $ npm install <package>
 
@@ -35,8 +38,11 @@ $ npm update <package> --save -g
 
 $ run fixes if needed:
 $ bin/fixes/<script>
+```
 
 **Update NPM itself**
 
+```
 $ su <password>
 # curl -L https://npmjs.com/install.sh | sh
+```
