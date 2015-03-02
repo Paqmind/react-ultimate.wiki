@@ -3,8 +3,8 @@
 ## Development
 
 ```
-$ gulp frontend:bundle-vendors # repeat at any vendor change
 $ gulp                         # nodemon, watches, etc. *
+$ gulp frontend:bundle-vendors # repeat at any vendor change
 $ gulp dist                    # dist all, exits on first error (use for precommit builds)
 $ gulp devel                   # dist all + gulp (*)
 $ git commit
