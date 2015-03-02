@@ -5,7 +5,8 @@
 ```
 $ gulp frontend:bundle-vendors # repeat at any vendor change
 $ gulp                         # nodemon, watches, etc. *
-$ gulp devel                   # gulp dist + gulp (*)
+$ gulp dist                    # dist all, exits on first error (use for precommit builds)
+$ gulp devel                   # dist all + gulp (*)
 $ git commit
 $ bin/commit [--bin] [<git-commit-params>] -- git stash, gulp dist, git commit, git unstash
                                            -- to run tests against commit state, not working dir
