@@ -24,6 +24,7 @@ $ bin/release -- (TODO should require empty git status) gulp release, git push, 
 ```
 $ npm install               -- installs locally according to package.json
 $ npm install <package>
+$ npm install --production  -- (TODO split to dev & prod sections)
 
 $ npm install gulp -g       -- installs globally according to package.json
 $ npm install babel -g
