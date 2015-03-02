@@ -36,9 +36,6 @@ $ npm outdated -g
 
 $ npm update <package> --save
 $ npm update <package> --save -g
-
-$ run fixes if needed:
-$ bin/fixes/<script>
 ```
 
 **Update NPM itself**
@@ -46,4 +43,11 @@ $ bin/fixes/<script>
 ```
 $ su <password>
 # curl -L https://npmjs.com/install.sh | sh
+```
+
+## Fixes
+
+```
+$ bin/fixes/globule  # remove stale lodash
+$ bin/fixes/gulp     # shebang: node -> babel-node
 ```
