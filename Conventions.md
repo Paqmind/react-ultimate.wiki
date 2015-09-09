@@ -11,11 +11,19 @@
 
 ### CRUD
 
-* `add`: create ("create user" sounds controversial)
-* `detail`: read (read is a confusing name)
-* `edit`: update as POST or PUT (full data)
-* `update`: update as PATCH (partial data)
-* `remove`: delete (delete sounds irreversible which the action shouldn't be)
+#### Motivations
+
+* `add`: "create user" sounds controversial)
+* `detail`: "read" is a confusing name
+* `remove`: "delete" sounds irreversible which the action shouldn't be
+
+#### HTTP VERBS
+
+* `add`: POST /api/robots/
+* `add-or-edit`: PUT /api/robots/:id
+* `update`: PATCH /api/robots/:id
+* `detail`: GET /api/robots/:id
+* `remove`: DELETE /api/robots/:id
 
 ### Actions
 
