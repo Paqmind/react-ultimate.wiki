@@ -17,7 +17,7 @@
 * **detail**: "read" is a confusing name
 * **remove**: "delete" sounds irreversible which the action shouldn't be
 
-#### HTTP VERBS
+#### HTTP verbs
 
 * **add**: `POST /api/robots/`
 * **add-or-edit**: `PUT /api/robots/:id`
