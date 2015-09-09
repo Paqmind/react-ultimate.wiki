@@ -4,7 +4,7 @@
 * **detail**: "read" is a confusing name
 * **remove**: "delete" sounds irreversible which the action shouldn't be
 
-## Core REST API 
+## REST API 
 
 * **index**: `GET /api/robots/`
 * **add**: `POST /api/robots/`
