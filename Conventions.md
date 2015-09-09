@@ -1,12 +1,10 @@
-## Names
-
-### Motivations for some words
+## Motivations for some words
 
 * **add**: "create user" sounds controversial)
 * **detail**: "read" is a confusing name
 * **remove**: "delete" sounds irreversible which the action shouldn't be
 
-### Core REST API 
+## Core REST API 
 
 * **index**: `GET /api/robots/`
 * **add**: `POST /api/robots/`
@@ -16,15 +14,15 @@
 * **detail**: `GET /api/robots/:id`
 * **remove**: `DELETE /api/robots/:id`
 
-### Frontend actions
+## Frontend actions
 
-#### Index
+### Index
 
 * `fetchIndex`: fetch data for index page
 * `loadIndex`: fetch or load cached data for index page
 * `establishIndex`: accept current URL as index page (makes sense for URL bound components only)
 
-#### Item
+### Item
 
 * `fetchItem`: fetch data for item page (edit, detail...)
 * `loadItem`: fetch or load cached data for item page (edit, detail...)
@@ -33,7 +31,7 @@
 * `editItem`: edit item
 * `removeItem`: submit removal form or click remove link
 
-### Imports
+## Imports
 
 Use extended module names:
 
