@@ -19,11 +19,11 @@
 
 #### HTTP VERBS
 
-* `add`: POST /api/robots/
-* `add-or-edit`: PUT /api/robots/:id
-* `update`: PATCH /api/robots/:id
-* `detail`: GET /api/robots/:id
-* `remove`: DELETE /api/robots/:id
+* `add`: `POST /api/robots/`
+* `add-or-edit`: `PUT /api/robots/:id`
+* `update`: `PATCH /api/robots/:id`
+* `detail`: `GET /api/robots/:id`
+* `remove`: `DELETE /api/robots/:id`
 
 ### Actions
 
