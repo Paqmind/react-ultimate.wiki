@@ -1,5 +1,3 @@
-# Conventions
-
 ## Names
 
 ### Motivations for some words
