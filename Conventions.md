@@ -8,7 +8,6 @@
 
 * **index**: `GET /api/robots/`
 * **add**: `POST /api/robots/`
-
 * **add-or-edit**: `PUT /api/robots/:id`
 * **update**: `PATCH /api/robots/:id`
 * **detail**: `GET /api/robots/:id`
