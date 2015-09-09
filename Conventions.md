@@ -1,12 +1,5 @@
 # Conventions
 
-## Style guide
-
-* 2 spaces (node.js), 
-* double quotes (in-line with Clojure & Elm)
-* semicolons
-* ES6
-
 ## Names
 
 ### Motivations for some words
