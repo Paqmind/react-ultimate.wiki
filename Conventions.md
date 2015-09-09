@@ -3,7 +3,7 @@
 ## Style guide
 
 * 2 spaces (node.js), 
-* double quotes (in line with Clojure & Elm)
+* double quotes (in-line with Clojure & Elm)
 * semicolons
 * ES6
 
