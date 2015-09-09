@@ -3,7 +3,7 @@
 ## Style guide
 
 * 2 spaces (node.js), 
-* double quotes (clojurescript)
+* double quotes (in line with Clojure & Elm)
 * semicolons
 * ES6
 
@@ -11,19 +11,28 @@
 
 ### CRUD
 
-* `add`: create *(most of things people create are in real world)*
-* `detail`: read *(read is confusing name)*
-* `edit`: update *(both are good, I still like second better)*
-* `remove`: delete *(delete sounds irreversible, which the action shouldn't be)*
+* `add`: create ("create user" sounds controversial)
+* `detail`: read (read is a confusing name)
+* `edit`: update as POST or PUT (full data)
+* `update`: update as PATCH (partial data)
+* `remove`: delete (delete sounds irreversible which the action shouldn't be)
 
-### Reflux Actions
+### Actions
 
-* `loadMany`: load data for index page
-* `loadOne`: load data for single-model page
-* `add`: submit add form 
-* `edit`: submit edit form 
-* `remove`: submit remove form or click remove link
-* ...
+#### Index
+
+* `fetchIndex`: fetch data for index page
+* `loadIndex`: fetch or load cached data for index page
+* `establishIndex`: accept current URL as index page (makes sense for URL bound components only)
+
+#### Item
+
+* `fetchItem`: fetch data for item page (edit, detail...)
+* `loadItem`: fetch or load cached data for item page (edit, detail...)
+* `establishItem`: accept current URL as item page (makes sense for URL bound components only)
+* `addItem`: add item
+* `editItem`: edit item
+* `removeItem`: submit removal form or click remove link
 
 ### Imports
 
